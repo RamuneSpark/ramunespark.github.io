@@ -32,3 +32,4 @@ Disallow: /patchTights/js/
 Disallow: /patchTights/modules/
 Disallow: /patchTights/sound/
 Disallow: /kimochi/
+Disallow: /kotonohaDarts-gp/
