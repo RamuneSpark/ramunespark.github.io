@@ -31,5 +31,10 @@ Disallow: /patchTights/css/
 Disallow: /patchTights/js/
 Disallow: /patchTights/modules/
 Disallow: /patchTights/sound/
+Disallow: /hitsuji/image/
+Disallow: /hitsuji/sys/
+Disallow: /hitsuji/css/
+Disallow: /hitsuji/js/
+Disallow: /hitsuji/sound/
 Disallow: /kimochi/
 Disallow: /kotonohaDarts-gp/
